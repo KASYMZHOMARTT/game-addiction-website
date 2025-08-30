@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Жасөспірімдердің ойынға тәуелділігінің алдын алу</title>
+  <meta name="description" content="Веб‑сайт: ойынға тәуелділік деген не, белгілері, алдын алу әдістері және интерактивті өзін‑өзі бағалау тесті." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#top">
+        <span class="logo-badge">GA</span>
+        <span>Ойынға тәуелділіктің алдын алу</span>
+      </a>
+      <nav aria-label="Негізгі навигация">
+        <ul>
+          <li><a href="#what">Ойынға тәуелділік деген не?</a></li>
+          <li><a href="#symptoms">Белгілері</a></li>
+          <li><a href="#methods">Алдын алу</a></li>
+          <li><a href="#quiz">Тест</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">Информатика · HTML · CSS · JavaScript</span>
+          <h1>Жасөспірімдердің ойынға тәуелділігінің алдын алу әдістері</h1>
+          <p class="lead">Бұл лэндинг ойынға тәуелділіктің мәнін түсіндіреді, негізгі белгілерін көрсетеді, алдын алу бойынша нақты қадамдар ұсынады және өзін‑өзі бағалау тестін ұсынады.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn" href="#quiz">Тестті өту</a>
+            <a class="btn secondary" href="#methods">Алдын алу әдістері</a>
+          </div>
+          <div style="margin-top:14px" class="small">Жоба оқу мақсатында жасалған. Медициналық диагноз емес.</div>
+        </div>
+        <div class="hero-illus card">
+          <canvas id="spark" width="420" height="280" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT -->
+    <section id="what">
+      <div class="grid cols-2">
+        <div class="card" style="padding:18px">
+          <h2>Ойынға тәуелділік деген не?</h2>
+          <p>Ойынға тәуелділік — ойын әрекетіне бақылауды жоғалту, уақыт нормаларын сақтамау, оқу мен әлеуметтік өмірге зиян келтіретін мінез-құлық үлгісі. Бұл құбылыс психологиялық (дофаминдік марапат), әлеуметтік (құрдастар ықпалы) және ұйымдастырушылық (уақытты басқарудың әлсіздігі) факторлардың бірігуінен туындайды.</p>
+          <ul class="list" style="margin-top:8px">
+            <li>Ойын уақытын жоспардан жиі асыру</li>
+            <li>Сабақ, ұйқы, тамақтануды кейінге қалдыру</li>
+            <li>Ашу, мазасыздық, кінә сезімі</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:18px">
+          <h2>Неліктен бұл маңызды?</h2>
+          <div class="kpi"><div class="dot"></div><div>Оқу үлгерімінің төмендеуі және назардың бөлінуі</div></div>
+          <div class="kpi"><div class="dot" style="background:var(--accent)"></div><div>Ұйқының бұзылуы және шаршау</div></div>
+          <div class="kpi"><div class="dot" style="background:var(--danger)"></div><div>Оқшаулану, жанжалдар, эмоционалдық күйзеліс</div></div>
+          <p class="small" style="margin-top:8px">Алдын алу — ерте әдет қалыптастыру, ата‑аналық қолдау және саналы цифрлық мәдениет арқылы жүзеге асады.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYMPTOMS -->
+    <section id="symptoms">
+      <div class="card" style="padding:18px">
+        <h2>Симптомдар мен белгілер</h2>
+        <div class="grid cols-3">
+          <div class="pill">Уақытты жоғалту, «тағы бір раунд»</div>
+          <div class="pill">Ұйқының қысқаруы</div>
+          <div class="pill">Сабақ/жұмысқа немқұрайды қарау</div>
+          <div class="pill">Ашуланшақтық, мазасыздық</div>
+          <div class="pill">Қызығушылықтардың тарылуы</div>
+          <div class="pill">Әлеуметтік оқшаулану</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODS -->
+    <section id="methods">
+      <div class="grid cols-2">
+        <div class="card" style="padding:18px">
+          <h2>Алдын алу әдістері</h2>
+          <ol class="list" style="counter-reset:item">
+            <li><strong>Ата‑аналық бақылау:</strong> экран уақытына лимит, мазмұн сүзгілері, отбасылық келісім.</li>
+            <li><strong>Уақыт менеджменті:</strong> сабақ → демалыс → экран қағидасы, Помодоро, ұйқы гигиенасы.</li>
+            <li><strong>Балама белсенділіктер:</strong> спорт, музыка, еріктілік, офлайн хобби.</li>
+            <li><strong>Ашық диалог:</strong> эмоция, триггерлер туралы сөйлесу, мақсат қою.</li>
+            <li><strong>Мектеп қолдауы:</strong> цифрлық сауат, сынып сағаттары, психологқа жолдау.</li>
+          </ol>
+        </div>
+        <div class="card" style="padding:18px">
+          <h2>Құралдар тізімі</h2>
+          <ul class="list">
+            <li>Ата‑аналық бақылау: iOS Screen Time, Google Family Link, Microsoft Family Safety</li>
+            <li>Фокус/таймер: Forest, Focus To‑Do, Android Focus Mode</li>
+            <li>Ұйқы гигиенасы: жүйелі ұйқы уақыты, экранды ұйқыдан 1 сағ. бұрын тоқтату</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+      <div class="card quiz">
+        <h2>Интерактивті тест: «Менде тәуелділік қаупі бар ма?»</h2>
+        <p class="small">Әр тұжырым бойынша өзіңізге сай балды таңдаңыз: 0 — мүлде жоқ · 1 — сирек · 2 — кейде · 3 — жиі · 4 — өте жиі</p>
+
+        <form id="quizForm" novalidate>
+          <div class="question">
+            <h4>1) Ойын кесірінен ұйқымды қысқартамын.</h4>
+            <div class="scale" data-q="q1"></div>
+          </div>
+          <div class="question">
+            <h4>2) «Соңғы бір раунд» деп уәде беріп, уақытты асырып жіберемін.</h4>
+            <div class="scale" data-q="q2"></div>
+          </div>
+          <div class="question">
+            <h4>3) Сабаққа/үй тапсырмасына ойыннан кейін ғана кірісемін.</h4>
+            <div class="scale" data-q="q3"></div>
+          </div>
+          <div class="question">
+            <h4>4) Ойнауға тыйым салынса ашуланамын немесе мазасызданамын.</h4>
+            <div class="scale" data-q="q4"></div>
+          </div>
+          <div class="question">
+            <h4>5) Ойындарды ойламай бір күн өткізу қиын.</h4>
+            <div class="scale" data-q="q5"></div>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+            <button type="button" class="btn" id="calcBtn">Нәтижені көру</button>
+            <button type="reset" class="btn secondary" id="resetBtn">Тазалау</button>
+          </div>
+
+          <div class="result" id="result" hidden>
+            <h3 id="scoreText" style="margin:0 0 6px"></h3>
+            <p id="adviceText" style="margin:0"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="year"></span> Профилактика жобасы</div>
+      <div class="small">Бұл сайт ғылыми‑ағартушылық мақсатта. Дербес медициналық кеңесті алмастырмайды.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
